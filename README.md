@@ -18,5 +18,7 @@ Personal developer portfolio built with React and custom CSS, showcasing full-st
 
 ## Local Setup
 ```bash
+git clone [https://github.com/Arijittatai/my-portfolio.git](https://github.com/Arijittatai/my-portfolio.git)
+cd my-portfolio
 npm install
 npm run dev
