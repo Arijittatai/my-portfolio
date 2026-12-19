@@ -29,7 +29,7 @@ header {
   flex-wrap: wrap;
 }
 
-/* Bam-dike vertical LinkedIn + GitHub + divider line */
+/* Desktop: bam-dike vertical LinkedIn + GitHub + divider line */
 .header__socials {
   display: flex;
   flex-direction: column;
@@ -55,7 +55,7 @@ header {
   justify-content: center;
 }
 
-/* Dan-dike vertical Scroll Down */
+/* Desktop: dan-dike vertical Scroll Down */
 .scroll__down {
   position: absolute;
   right: -1.5rem;
@@ -67,10 +67,31 @@ header {
   text-decoration: none;
 }
 
-/* Mobile-e overlap na korar jonyo */
+/* Mobile: overlap chara niche clean stack */
 @media screen and (max-width: 640px) {
-  .header__socials,
-  .scroll__down {
+  .header__container {
+    min-height: auto;
+    padding-bottom: 1.5rem;
+  }
+
+  .header__socials {
+    position: static;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-top: 1.75rem;
+    font-size: 1.3rem;
+  }
+
+  .header__socials::after {
     display: none;
+  }
+
+  .scroll__down {
+    position: static;
+    transform: none;
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 0.9rem;
   }
 }
