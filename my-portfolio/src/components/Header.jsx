@@ -3,6 +3,29 @@ import './header.css'
 import { BsLinkedin } from 'react-icons/bs'
 import { FaGithub } from 'react-icons/fa'
 
+const HeaderSocials = () => {
+  return (
+    <div className="header__socials" aria-label="Social links">
+      <a
+        href="https://linkedin.com/in/arijit-gantait"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="LinkedIn"
+      >
+        <BsLinkedin />
+      </a>
+      <a
+        href="https://github.com/Arijittatai"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="GitHub"
+      >
+        <FaGithub />
+      </a>
+    </div>
+  )
+}
+
 const Header = () => {
   return (
     <header id="home">
@@ -21,31 +44,7 @@ const Header = () => {
           <a href="#portfolio" className="btn">View Projects</a>
         </div>
 
-        <div className="header__highlights" aria-label="Key highlights">
-          <span className="header__pill">MERN Stack</span>
-          <span className="header__pill">Python &amp; SQL</span>
-          <span className="header__pill">B.Tech CS &apos;26</span>
-          <span className="header__pill">Open to SDE Roles</span>
-        </div>
-
-        <div className="header__socials">
-          <a
-            href="https://linkedin.com/in/arijit-gantait"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn"
-          >
-            <BsLinkedin />
-          </a>
-          <a
-            href="https://github.com/Arijittatai"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="GitHub"
-          >
-            <FaGithub />
-          </a>
-        </div>
+        <HeaderSocials />
 
         <a href="#contact" className="scroll__down">Scroll Down</a>
       </div>
