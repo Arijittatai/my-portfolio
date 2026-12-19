@@ -17,7 +17,6 @@ Personal developer portfolio built with React and custom CSS, showcasing full-st
 - **Personal Developer Portfolio:** Responsive dark-themed portfolio built with React and custom CSS.
 
 ## Local Setup
-## Local Setup
 ```bash
 git clone [https://github.com/Arijittatai/my-portfolio.git](https://github.com/Arijittatai/my-portfolio.git)
 cd my-portfolio
