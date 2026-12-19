@@ -1,15 +1,20 @@
 footer {
+  background: #dce5f2; /* AG theke ses obdi lite color */
+  color: #161b29;
   padding: 3.5rem 1.25rem 6rem;
   text-align: center;
   font-size: 0.95rem;
   margin-top: 5rem;
+  border-top: 1px solid rgba(22, 27, 41, 0.12);
 }
 
 .footer__logo {
+  color: #1d4ed8;
   font-size: 2rem;
   font-weight: 700;
   display: inline-block;
   margin-bottom: 1.75rem;
+  text-decoration: none;
 }
 
 .permalinks {
@@ -22,11 +27,21 @@ footer {
   list-style: none;
 }
 
+.permalinks a {
+  color: #161b29;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.permalinks a:hover {
+  color: #1d4ed8;
+}
+
 .footer__socials {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 1.25rem; /* Instagram & X er majher clean gap */
+  gap: 1.25rem;
   margin-bottom: 2.5rem;
 }
 
@@ -37,18 +52,18 @@ footer {
   width: 44px;
   height: 44px;
   border-radius: 10px;
-  background: #1f2430;
-  color: #ffffff;
+  background: #161b29;
+  color: #f8fafc;
   font-size: 1.15rem;
   text-decoration: none;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .footer__socials a:hover {
-  background: #11151d;
+  background: #1d4ed8;
   transform: translateY(-2px);
 }
 
 .footer__copyright {
-  opacity: 0.85;
+  color: rgba(22, 27, 41, 0.8);
 }
