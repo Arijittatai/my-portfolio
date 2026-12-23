@@ -28,7 +28,7 @@ const data = [
     title: "Expense Splitter (Java CLI)",
     desc:"A console-based expense splitting application built with pure Java supporting group-wise tracking, multiple payers per expense, EQUAL/EXACT/PERCENTAGE split modes, PriorityQueue-based greedy debt simplification, and automatic CSV persistence.",
     github: "https://github.com/Arijittatai/ExpenseSplitter",
-    demo: null
+    demo: ""
   }
 ]
 
