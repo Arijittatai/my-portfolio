@@ -12,7 +12,7 @@ const Experience = () => {
         <div className="experience__frontend">
           <h3>Frontend Development</h3>
           <div className="experience__content">
-            {['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS', 'Java'].map((skill) => (
+            {['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS'].map((skill) => (
               <article className="experience__details" key={skill}>
                 <BsPatchCheckFill className="experience__details-icon" />
                 <div>
@@ -27,7 +27,7 @@ const Experience = () => {
         <div className="experience__backend">
           <h3>Backend & Core</h3>
           <div className="experience__content">
-            {['Node.js', 'Express.js', 'MongoDB', 'SQL', 'Python'].map((skill) => (
+            {['Node.js', 'Express.js', 'MongoDB', 'SQL', 'Python', 'Java'].map((skill) => (
               <article className="experience__details" key={skill}>
                 <BsPatchCheckFill className="experience__details-icon" />
                 <div>
