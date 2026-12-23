@@ -15,7 +15,7 @@ Personal developer portfolio built with React and custom CSS, showcasing full-st
 - **Job Application Tracker (MERN):** Full-stack app with JWT auth, search, and filtering using React, Node.js, Express, and MongoDB.
 - **NutriSnap+ (AI Food Recognition):** AI-powered Bengali food recognition and calorie estimation using YOLOv8 and VGG16/MobileNetV2.
 - **Personal Developer Portfolio:** Responsive dark-themed portfolio built with React and custom CSS.
-- **Expense Splitter (Java CLI):** Console-based expense splitter built with pure Java featuring group-wise tracking, multi-payer entries, EQUAL/EXACT/PERCENTAGE splits, PriorityQueue-based greedy debt simplification, and CSV persistence. ([GitHub](https://github.com/Arijittatai/ExpenseSplitter))
+- **Expense Splitter (Java CLI):** Console-based expense splitter built with pure Java featuring group-wise tracking, multi-payer entries, EQUAL/EXACT/PERCENTAGE splits, PriorityQueue-based greedy debt simplification, and CSV persistence.
 
 ## Local Setup
 ```bash
